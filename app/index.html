@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hearth & Ledger — the Marlowe household's budget: income, spending, budgets, goals and reports, all in one place.">
+  <title>Hearth &amp; Ledger — Household Budget</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#/"><span class="brand-mark">⌂</span> Hearth <span class="amp">&amp;</span> Ledger</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#/">Dashboard</a>
+        <a href="#/transactions">Transactions</a>
+        <a href="#/budget">Budget</a>
+        <a href="#/goals">Goals</a>
+        <a href="#/reports">Reports</a>
+      </nav>
+      <div class="month-switch" aria-label="Month">
+        <button id="prev-month" aria-label="Previous month">‹</button>
+        <span id="month-label">November 2026</span>
+        <button id="next-month" aria-label="Next month">›</button>
+      </div>
+    </div>
+  </header>
+  <main id="page" class="wrap"></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Hearth &amp; Ledger — the Marlowe household's books. Data stays in your browser; nothing leaves this device.</p>
+      <button id="reset-books" class="link-btn" type="button">Reset to the seed books</button>
+    </div>
+  </footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
